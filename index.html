@@ -1,84 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>End World Hunger?</title>
-<style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An update from Sai about his Instagram account.">
+  <title>Instagram account update | Sai Builds Wealth</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: dark; }
     body {
-        font-family: Arial, sans-serif;
-        height: 100vh;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        position: relative;
+      margin: 0;
+      background: #11110f;
+      color: #f7f2e8;
+      font-family: system-ui, sans-serif;
     }
-
-    #yesBtn, #noBtn {
-        padding: 10px 30px;
-        font-size: 18px;
-        margin: 100px;
-        position: absolute;
+    main {
+      width: min(100% - 48px, 1100px);
+      margin: 0 auto;
+      padding: 0 0 48px;
     }
-
-    #noBtn {
-        position: static; /* stays in flow */
+    header {
+      padding: 29px 0;
+      border-bottom: 1px solid #3c3425;
+      font-weight: 650;
+      letter-spacing: .015em;
+      color: #e6c37e;
     }
-
-    #message {
-        margin-top: 20px;
-        font-size: 20px;
-        color: #444;
+    .notice {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+      gap: clamp(48px, 8vw, 110px);
+      align-items: start;
+      padding-top: clamp(42px, 7vw, 88px);
     }
-</style>
+    .message { padding-top: clamp(0px, 3vw, 40px); }
+    h1 {
+      max-width: 15ch;
+      margin: 0;
+      font-family: Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.5rem, 5.5vw, 4.8rem);
+      letter-spacing: -.04em;
+      line-height: 1.05;
+    }
+    p {
+      max-width: 34ch;
+      margin: 24px 0 0;
+      font-size: clamp(1.125rem, 2vw, 1.35rem);
+      line-height: 1.55;
+      color: #ddd5c6;
+    }
+    .message a { color: #e6c37e; overflow-wrap: anywhere; }
+    figure { margin: 0; }
+    figure a { display: block; border-radius: 16px; }
+    a:focus-visible { outline: 3px solid #e6c37e; outline-offset: 5px; }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #4a4337;
+      border-radius: 16px;
+    }
+    figcaption { margin-top: 12px; color: #c8bdab; font-size: .9rem; }
+    @media (max-width: 720px) {
+      main { width: min(100% - 40px, 440px); }
+      header { padding: 21px 0; }
+      .notice { grid-template-columns: 1fr; gap: 28px; }
+      p { margin-top: 16px; }
+    }
+  </style>
 </head>
 <body>
-
-<h1>Sai appreciates your curiosity. Please answer this question to get in touch with him!</h1>
-<h1>Are you willing to end world hunger?</h1>
-
-<button id="yesBtn">Yes</button>
-<button id="noBtn">No</button>
-
-<div id="message"></div>
-
-<script>
-const yesBtn = document.getElementById("yesBtn");
-const noBtn = document.getElementById("noBtn");
-const message = document.getElementById("message");
-
-let noMessage = null; // store the message once
-
-// Move the Yes button when hovering
-yesBtn.addEventListener("mouseover", () => {
-    const maxX = window.innerWidth - yesBtn.offsetWidth;
-    const maxY = window.innerHeight - yesBtn.offsetHeight;
-
-    const newX = Math.random() * maxX;
-    const newY = Math.random() * maxY;
-
-    yesBtn.style.left = newX + "px";
-    yesBtn.style.top = newY + "px";
-});
-
-// Show the No message once per session
-noBtn.addEventListener("click", () => {
-    if (!noMessage) {
-        const messages = [
-            "Wow. Bold choice.",
-            "You must be the one who microwaves the ice cream.",
-            "That’s… one way to live.",
-            "Your spirit animal is probably a confused potato.",
-            "NASA just called. They want their mystery back."
-        ];
-        // pick a random one and store it
-        noMessage = messages[Math.floor(Math.random() * messages.length)];
-    }
-    message.textContent = noMessage;
-});
-</script>
-
+  <main>
+    <header>Sai Builds Wealth</header>
+    <div class="notice">
+      <section class="message" aria-labelledby="update">
+        <h1>Instagram account update</h1>
+        <p>Instagram disabled my account, <strong>@saibuildswealth</strong>, citing its fraud and deception policy.</p>
+        <p>Thanks for everything. You guys have been amazing. It’s been great getting to know you all, and I’m glad I got to meet some of you in person.</p>
+        <p>If you’d like to reach out, please email <a href="mailto:msai@duck.com">msai@duck.com</a>.</p>
+      </section>
+      <figure>
+        <a href="/instagram-account-notice.png" aria-label="Open Instagram’s account notice at full size">
+          <img src="/instagram-account-notice.png" width="1284" height="2778" alt="Instagram’s notice says it disabled saibuildswealth on December 1, 2026, after reviewing it under its fraud and deception policy.">
+        </a>
+        <figcaption>Instagram’s account notice. Tap to enlarge.</figcaption>
+      </figure>
+    </div>
+  </main>
 </body>
-</html> 
+</html>
